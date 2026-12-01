@@ -1,16 +1,14 @@
-## Hi there 👋
+Hii there
 
-<!--
-**10xOnkar/10xonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Onkar Rahul Kawale*
 
-Here are some ideas to get you started:
+M.Tech (Dual Degree) in Artificial Intelligence & Machine Learning, IIT Madras
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+* **[adk-multi-agent-career-guidance](https://github.com/10xonkar/adk-multi-agent-career-guidance):** Multi-agent career planning and guidance system built with Google ADK.
+* **[gemini-4-sprints](https://github.com/10xonkar/gemini-4-sprints):** Integrated task-management and Google Calendar scheduling application.
+
+## Core Stack
+Python (`scikit-learn`, `pandas`, `matplotlib`, `Flask`), SQL, PostgreSQL, Google ADK, Hugging Face, MCP, Linux, Git
+
+<sub>* Onkar Patil and Onkar Rahul Kawale refer to the same individual.</sub>
