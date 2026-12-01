@@ -3,7 +3,7 @@
 M.Tech (Dual Degree) in Artificial Intelligence & Machine Learning, IIT Madras
 
 ## Research Experience
-* **Summer Research Intern, CTARA, IIT Bombay (June 2026 - July 2026):** Applied data-driven analysis to rural water systems, sustainable engineering, and climate-impact modeling (IITB-Honeywell Sustainability Innovation Hackathon 2026).
+* **Summer Research Intern, CTARA, IIT Bombay (June 2026 - August 2026):** Applied data-driven analysis to rural water systems, sustainable engineering, and climate-impact modeling (IITB-Honeywell Sustainability Innovation Hackathon 2026).
 
 ## Featured Projects
 * **[adk-multi-agent-career-guidance](https://github.com/10xonkar/adk-multi-agent-career-guidance):** Multi-Agent Career Planning & Guidance System built with Python and Google Agent Development Kit (ADK).
